@@ -1,0 +1,20 @@
+:root {
+  --green: #00b51d;
+  --green-deep: #00842b;
+  --green-soft: #e9f8ec;
+  --green-line: #cdeed3;
+  --amber: #e09015;
+  --amber-bg: #fff8e8;
+  --amber-line: #f5dfb0;
+  --bg: #f5f6f2;
+  --card: #ffffff;
+  --text: #222222;
+  --text-2: #5f6368;
+  --text-3: #9aa0a6;
+  --line: #eceee9;
+  --danger: #d93025;
+  --shadow-sm: 0 1px 3px rgba(20, 30, 20, 0.06);
+  --shadow-md: 0 6px 20px rgba(20, 40, 24, 0.1);
+  --radius: 12px;
+  --font: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, -apple-system, sans-serif;
+}

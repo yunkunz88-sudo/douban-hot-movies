@@ -1,0 +1,8 @@
+node_modules/
+dist/
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.tmp/
+进度记录.md

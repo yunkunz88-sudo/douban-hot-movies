@@ -1,0 +1,138 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  user-select: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d5dad3;
+  border-radius: 8px;
+  border: 2px solid var(--bg);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #bfc6be;
+}
+
+.app-shell {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(1200px 300px at 20% -80px, rgba(0, 181, 29, 0.07), transparent 70%),
+    var(--bg);
+}
+
+.app-main {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* 通用横幅 */
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.banner.warn {
+  background: var(--amber-bg);
+  border: 1px solid var(--amber-line);
+  color: #8a5a06;
+}
+.banner.error {
+  background: #fdecea;
+  border: 1px solid #f6c9c4;
+  color: #a5271d;
+}
+.banner .banner-text {
+  flex: 1;
+}
+.banner .banner-btn {
+  flex: none;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.banner .banner-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+.pill.green {
+  background: var(--green-soft);
+  color: var(--green-deep);
+}
+.pill.amber {
+  background: #fdf1d9;
+  color: #9a6408;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 22px 18px;
+}
+
+/* 城市下拉框弹层 */
+.city-popper .el-select-dropdown__list {
+  max-height: 320px;
+}
+.city-popper .el-select-dropdown__item {
+  font-size: 13px;
+}
+.city-popper .el-select-dropdown__item.is-selected {
+  color: var(--green-deep);
+  font-weight: 700;
+}
