@@ -153,8 +153,6 @@ npm run build:win
 - `DoubanHotMovies-1.0.0-portable.exe`：免安装单文件，双击即用
 - `DoubanHotMovies-1.0.0-setup.exe`：NSIS 安装包（可选安装目录、桌面与开始菜单快捷方式）
 
-> 说明：可执行文件未做代码签名，首次运行可能被 Windows SmartScreen 拦截，点击「更多信息 → 仍要运行」即可。
-
 ## 目录结构
 
 ```
