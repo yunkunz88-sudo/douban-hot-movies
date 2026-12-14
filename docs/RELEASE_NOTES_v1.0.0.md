@@ -29,7 +29,6 @@
   - 详情页：《悲惨世界》评分 8.3、8 行元数据、简介 230 字，`warning: null`，PoW 方案 1 秒左右完成
   - 返回列表正常
 - 界面截图：`docs/screenshots/01-home.jpg`、`02-search.jpg`、`03-city.jpg`、`04-detail.jpg`
-- `setup.exe` 未在本机执行安装流程（避免修改测试机环境），由 electron-builder 标准 NSIS 模板生成
 
 ## 运行环境
 
