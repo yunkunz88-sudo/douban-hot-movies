@@ -14,8 +14,7 @@
     "build:dir": "npm run build:renderer && electron-builder --win --dir",
     "screenshot": "electron scripts/screenshot.js",
     "test": "node --test \"tests/*.test.js\"",
-    "probe": "node scripts/probe.js",
-    "fetch-fixtures": "node scripts/fetch-fixtures.js"
+    "probe": "node scripts/probe.js"
   },
   "dependencies": {
     "cheerio": "^1.0.0"

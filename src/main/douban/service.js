@@ -1,7 +1,7 @@
 'use strict';
 
 const { CACHE_TTL, DEFAULT_CITY, SEED_CITIES } = require('../util/constants');
-const { CODES, AppError, toAppError } = require('../util/errors');
+const { toAppError } = require('../util/errors');
 const { noopLogger } = require('../util/logger');
 const {
   nowPlayingUrl,
@@ -21,7 +21,7 @@ const { toSummary } = require('./offlineAdapter');
 const { DetailFetcher } = require('./detail');
 const { DoubanClient } = require('./client');
 
-/** 在当前城市影片列表中按关键词过滤（纯函数，供 UI 与测试复用） */
+/** 在当前城市影片列表中按关键词过滤（纯函数；字段口径与渲染层 utils/filter.js 保持一致） */
 function filterMovies(movies, query) {
   const q = cleanText(query).toLowerCase();
   if (!q) return Array.isArray(movies) ? movies.slice() : [];
@@ -31,8 +31,11 @@ function filterMovies(movies, query) {
       m.originalTitle,
       m.releaseYear,
       m.region,
+      m.duration,
       ...(Array.isArray(m.genres) ? m.genres : []),
       ...(Array.isArray(m.countries) ? m.countries : []),
+      ...(Array.isArray(m.directors) ? m.directors : []),
+      ...(Array.isArray(m.actors) ? m.actors : []),
     ]
       .filter(Boolean)
       .join(' ')

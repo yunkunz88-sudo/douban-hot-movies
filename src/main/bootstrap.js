@@ -1,7 +1,7 @@
 'use strict';
 
 const path = require('node:path');
-const { APP_NAME, CACHE_TTL, DEFAULT_CITY } = require('./util/constants');
+const { APP_NAME, DEFAULT_CITY } = require('./util/constants');
 const { CODES, AppError, serializeError } = require('./util/errors');
 const { createLogger } = require('./util/logger');
 const { JsonCacheStore } = require('./cache/store');
@@ -159,4 +159,4 @@ function initMain({ app, BrowserWindow, ipcMain, protocol, session, shell, rootD
   return { paths, logger, cache, config, service, imageCache, client, offlineData };
 }
 
-module.exports = { initMain, CACHE_TTL };
+module.exports = { initMain };
